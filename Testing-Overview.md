@@ -75,6 +75,7 @@ End-to-end testing provides more expensive (i.e., slow) tests that can test the 
 
 Adding the following articles as they were the main resources I utilized while setting up our test suite and considering what would be first initial tests.
 
+1. [Snapshot Testing - Jest](https://jestjs.io/docs/en/snapshot-testing) - quick and dirty overview of how snapshots in Jest work.
 1. [Testing React with Jest and Enzyme I](https://medium.com/codeclan/testing-react-with-jest-and-enzyme-20505fec4675)
 1. [Testing React Components with Jest and Enzyme- In Depth](https://blog.bitsrc.io/how-to-test-react-components-with-jest-and-enzyme-in-depth-145fcd06b90)
 1. [Continuously testing React applications with Jest and Enzyme](https://circleci.com/blog/continuously-testing-react-applications-with-jest-and-enzyme/)
